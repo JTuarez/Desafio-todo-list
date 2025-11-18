@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Desafío - Todo List</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Todo List</h1>
+
+      <!-- FORMULARIO PARA AGREGAR TAREAS -->
+      <section class="add-task">
+        <h2>Agregar nueva tarea</h2>
+        <div class="form-row">
+          <input
+            type="text"
+            id="nueva-tarea"
+            placeholder="Escribe la descripción de la tarea"
+          />
+          <button id="btn-agregar">Agregar tarea</button>
+        </div>
+      </section>
+
+      <section class="content">
+        <!-- RESUMEN IZQUIERDA -->
+        <section class="resume">
+          <h2>Resumen</h2>
+          <p>Total de tareas: <span id="total-tareas">0</span></p>
+          <p>Tareas realizadas: <span id="tareas-realizadas">0</span></p>
+        </section>
+
+        <!-- LISTA DE TAREAS DERECHA -->
+        <section class="tasks">
+          <h2>Lista de tareas</h2>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Descripción</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="lista-tareas">
+                <!-- JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <section>
+      <p>JORDY TUAREZ</p>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
